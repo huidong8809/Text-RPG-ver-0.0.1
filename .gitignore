@@ -1,9 +1,0 @@
-# Visual Studio 빌드 결과물 및 임시 파일 제외
-x64/
-Debug/
-Release/
-.vs/
-*.user
-*.suo
-*.exe
-*.pdb
